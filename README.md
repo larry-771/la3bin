@@ -4,8 +4,7 @@
   <br>
 </h1>
 
-<h4 align="center">A premium football pitch booking platform built for Morocco.</h4>
-
+<h4 align="center">A premium football pitch booking platform 
 <p align="center">
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Laravel-12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
